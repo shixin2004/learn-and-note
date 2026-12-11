@@ -1,0 +1,4 @@
+interface:
+  display_name: "边学边记"
+  short_description: "用初学者能听懂的话讲清学习问题，每天记一篇，再按主题归纳"
+  default_prompt: "使用 $learn-and-note，把我当作第一次学这个概念的人来讲解，把今天的提问记在同一篇日文件中，并把知识整理到对应主题。"
